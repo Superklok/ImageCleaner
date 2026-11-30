@@ -1,3 +1,8 @@
+# ================================================================
+# 100% Commercially Usable Image Cleaning Python Script v1.4.0
+# Author: Trevor Morin | Superklok Labs ➔ superklok.com
+# ================================================================
+
 import os
 from PIL import Image
 

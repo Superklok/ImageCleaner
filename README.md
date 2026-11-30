@@ -1,4 +1,6 @@
-# 📸 ImageCleaner: 100% Commercially Usable Image Cleaning Python Script v1.0.0
+# 📸 ImageCleaner: 100% Commercially Usable Image Cleaning Python Script v1.4.0
+
+<img src="Promo/ImageCleaner Cover.png" />
 
 A lightweight, local Python script designed to strip all embedded metadata headers, EXIF tags, creation data, and ComfyUI workflow JSON schemas from your image files. 
 
@@ -48,7 +50,7 @@ This utility is 100% open-source under the [**MIT License**](LICENSE).
 
 ## 🚀 Take Your Enterprise Production to the Next Level
 
-**Superklok Labs** builds automated, hyper-scalable AI generation pipelines, custom model training, and production-ready toolsets.
+**Superklok Labs** builds automated, hyper-scalable AI generation pipelines, custom model training, and production-ready toolkits.
 
 If your organization needs enterprise-grade speed and robust pipeline engineering:
 
